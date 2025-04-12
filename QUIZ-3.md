@@ -2,6 +2,6 @@
 # WHO IS THE 7th HOKAGE !
 # A.ZETSU
 # B.DANZO
-# C.INO
+# C.NARUTO
 # D.CHOJI
 3/100
