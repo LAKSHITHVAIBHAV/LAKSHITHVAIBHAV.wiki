@@ -1,4 +1,3 @@
-#                                                                  EASY
 
 # WHO INVENTED THE RASENGAN !
 # A. KAKASHI 
