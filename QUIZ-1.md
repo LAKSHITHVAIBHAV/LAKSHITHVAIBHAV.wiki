@@ -4,5 +4,5 @@
 # A. KAKASHI 
 # B.NARUTO 
 # C.TSUNADE 
-# D.ITACHI 
+# D.MINATO 
 1/100
