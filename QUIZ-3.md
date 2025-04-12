@@ -1,4 +1,4 @@
-# EASY
+
 # WHO IS THE 7th HOKAGE !
 # A.ZETSU
 # B.DANZO
