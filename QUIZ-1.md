@@ -1,8 +1,8 @@
 #                                                                  EASY
 
 # WHO INVENTED THE RASENGAN !
-# A. KAKASHI HATAKE
-# B.NARUTO UZUMAKI
-# C.TSUNADE SENJU
-# D.ITACHI UCHIA
+# A. KAKASHI 
+# B.NARUTO 
+# C.TSUNADE 
+# D.ITACHI 
 1/100
