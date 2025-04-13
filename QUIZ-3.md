@@ -4,4 +4,3 @@
 # B.DANZO
 # C.NARUTO
 # D.CHOJI
-3/100
